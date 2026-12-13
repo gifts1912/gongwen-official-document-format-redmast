@@ -1,0 +1,87 @@
+{
+  "name": "redmast",
+  "displayName": "Official Document Format & Gongwen · RedMast",
+  "displayNameShort": "Document Format · RedMast",
+  "displayNameZh": "公文排版与公文格式检查 · RedMast",
+  "displayNameMiniZh": "公文排版·RedMast",
+  "description": "Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally.",
+  "descriptionZh": "公文排版与公文格式检查：把 Markdown 或 Word 草稿排成 GB/T 9704 党政机关公文格式，红头、发文字号、版记、页码按国标编排；也能检查已有 docx，按条款逐项列出不合规处。文件在本机解析和生成。",
+  "capabilities": [
+    "Turn a draft into a GB/T 9704 .docx with masthead, document number and imprint",
+    "Apply standard fonts, sizes, the 22-line by 28-character grid and page margins",
+    "Re-read the output or any existing .docx and list each clause that still fails",
+    "Save your organization's masthead, number prefix and imprint once and reuse them",
+    "Files are parsed and generated locally; only needed snippets go to your model"
+  ],
+  "capabilitiesZh": [
+    "草稿排成 GB/T 9704 公文 docx：红头、发文字号、版记依次到位",
+    "自动套用国标字体字号、每面 22 行每行 28 字的版心与页边距",
+    "排完回读校验，也能检查已有 docx，按条款逐项列出不合规处",
+    "本单位版头、文号前缀、版记设一次，之后每份公文直接复用",
+    "文件在本机解析和生成；只把必要的片段交给你正在用的模型"
+  ],
+  "keywords": [
+    "公文排版",
+    "公文格式检查",
+    "公文格式",
+    "红头文件",
+    "红头文件模板",
+    "公文模板",
+    "党政机关公文",
+    "official document format",
+    "gongwen",
+    "document",
+    "official document",
+    "gb/t 9704",
+    "word",
+    "docx",
+    "document formatting",
+    "government document",
+    "red header",
+    "deepseek",
+    "mcp",
+    "redmast",
+    "公文",
+    "国标格式",
+    "发文字号",
+    "WPS公文"
+  ],
+  "coreTerms": [
+    "document",
+    "gongwen"
+  ],
+  "githubTopics": [
+    "document",
+    "docx",
+    "word",
+    "gongwen",
+    "gb-t-9704",
+    "official-document",
+    "document-formatting",
+    "government",
+    "chinese",
+    "ooxml",
+    "template",
+    "productivity",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor",
+    "developer-tools"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/redmast.html",
+  "repository": "https://github.com/zhiyuanvision-lang/gongwen-official-document-format-redmast",
+  "packageNames": {
+    "harness": "dsh-gongwen-official-document-format-redmast",
+    "mcp": "gongwen-official-document-format-redmast-mcp"
+  },
+  "category": "productivity"
+}

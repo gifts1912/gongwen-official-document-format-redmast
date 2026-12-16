@@ -78,7 +78,7 @@
     "url": "https://zhiyuanv.com"
   },
   "homepage": "https://zhiyuanv.com/redmast.html",
-  "repository": "https://github.com/zhiyuanvision-lang/gongwen-official-document-format-redmast",
+  "repository": "https://github.com/gifts1912/gongwen-official-document-format-redmast",
   "packageNames": {
     "harness": "dsh-gongwen-official-document-format-redmast",
     "mcp": "gongwen-official-document-format-redmast-mcp"

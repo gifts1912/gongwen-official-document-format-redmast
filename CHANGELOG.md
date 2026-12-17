@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+## 0.1.3 (2026-12-17)
+
+- Update public repository and issue tracker links to `https://github.com/gifts1912`.
+
+- Free for your first 5 documents, without sign-in. Everything done on the same document within two hours is one use; the built-in example never counts.
+- Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards.
+- Fixed: `redmast install cursor` installs into Cursor only, the same as `--hosts cursor`; an unknown host name is an error (exit code 2) instead of installing everywhere. The same goes for `uninstall`.
+- Fixed: `redmast serve <folder>` uses that folder, and extra arguments are reported instead of ignored.
+
 ## 0.1.1 (2026-12-14)
 
 - Pricing: RedMast Pro is now a subscription. ¥3.9 / month through WeChat Pay in mainland China, $19.9 / year by card elsewhere, renewed automatically until cancelled. New subscribers get a 7-day free trial after signing in and confirming the subscription; the first charge comes 7 days later. The no-account trial on this computer is gone, and so is the one-time purchase. Earlier one-time purchases remain valid forever.

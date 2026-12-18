@@ -1,6 +1,6 @@
 {
   "name": "dsh-gongwen-official-document-format-redmast",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally.",
   "homepage": "https://zhiyuanv.com/redmast.html",
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",

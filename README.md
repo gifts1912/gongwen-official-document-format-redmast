@@ -1,10 +1,10 @@
 # Official Document Format & Gongwen · RedMast
 
-Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally.
+Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally. The checklist is for reference and needs a human review.
 
 ## Features
 
-- Turn a draft into a GB/T 9704 .docx with masthead, document number and imprint
+- Turn a draft into a GB/T 9704 .docx with masthead, joint issuers and imprint
 - Apply standard fonts, sizes, the 22-line by 28-character grid and page margins
 - Re-read the output or any existing .docx and list each clause that still fails
 - Save your organization's masthead, number prefix and imprint once and reuse them
@@ -19,18 +19,18 @@ Official document format and gongwen check: turn a Markdown or Word draft into t
 
 - **排版**：输入 Markdown、纯文本或 Word 草稿（.md / .txt / .docx），生成一个新的 .docx，草稿本身不动。扫描件、PDF、图片即使改成这些扩展名也会直接报错，不会排版。
   - A4 纸，天头 37mm、订口 28mm，版心 156mm × 225mm；用 Word 的文档网格排成每面 22 行、每行 28 字（`linePitch=579`、`charSpace=-850`）。
-  - 版头：份号、密级、紧急程度、红色发文机关标志（距版心上边缘 35mm，名称长时自动缩小字号）、发文字号（自动改成 `〔2026〕7号` 的写法）、签发人、红色分隔线。
-  - 主体：2 号小标宋标题、主送机关、3 号仿宋正文，一至四级层次依次用黑体、楷体、仿宋、仿宋；附件说明；署名和成文日期按“盖章 / 不盖章”两套规则定位；附注；附件另面编排。
-  - 版记：抄送、印发机关和印发日期，首末粗线、中间细线，贴在版心底部；按版面估算决定放在本页、下一个偶数页，还是先空一页再排（可用“单面印刷”改为就放最后一页）。
+  - 版头：份号、密级、紧急程度、红色发文机关标志（距版心上边缘 35mm，名称长时自动缩小字号）、发文字号（自动改成 `〔2026〕7号` 的写法）、签发人（几个人时每行两个）、红色分隔线。联合行文时几个机关名两端对齐、“文件”放在右侧居中，机关之间用顿号或换行隔开。
+  - 主体：2 号小标宋标题（长标题按词意回行，排成梯形或菱形）、主送机关（多到首页放不下正文时移到版记）、3 号仿宋正文，一至四级层次依次用黑体、楷体、仿宋、仿宋；附件说明；署名和成文日期按“盖章 / 不盖章 / 签名章”三种规则定位，联合行文的几个署名排整齐；附注；附件另面编排。
+  - 版记：抄送、印发机关和印发日期，首末粗线、中间细线，贴在版心底部。按双面印刷的习惯放在最后一个偶数页，放不下时另起（国标没有写“偶数页”三个字；单面印刷可以改成就放最后一页）。
   - 页码：4 号宋体“— 1 —”，单页居右空一字、双页居左空一字。
   - 常见写法自动规范化并逐条列出：方括号和“第”字的发文字号、成文日期和印发日期的汉字或带横线写法（正文里的日期不改字，排版结果的提醒里会点出“2026-12-10”这类写法）、标题末尾的句号、主送机关的半角冒号、抄送末尾缺句号、附件名称后的标点。
-- **检查**：读一份已有的 .docx，约 30 项逐项对照条款（纸张、页边距、行数字数、字体字号、颜色、发文字号、红线、标题、主送、层次、日期、版记、页码……），每项给出条款号、要求、实际值和位置。要修就把它当草稿再排一次，结果里有修复前后对照。
+- **检查**：读一份已有的 .docx，约 40 项逐项对照条款（纸张、页边距、行数字数、字体字号、颜色、份号密级、发文字号、签发人、红线、标题和回行、主送、层次序号、附件、日期、版记、页码……），每项给出条款号、要求、实际值和位置。要修就把它当草稿再排一次，结果里有修复前后对照。
 - **字体**：查本机有没有方正小标宋简体、仿宋_GB2312、黑体、楷体_GB2312、宋体，缺了给出可用的替代；也可以改用“Windows 常见字体”方案（仿宋、楷体）。RedMast 不附带、不下载字体。
 - **单位模板**：把发文机关标志、发文字号前缀、署名、抄送、印发机关存成模板（`~/.redmast/templates`），以后只填序号。
 
 ## 隐私
 
-文件在本机解析和生成；只把必要的片段交给你正在用的模型。规则拿不准某段是标题还是署名时，智能体看到的是打码后的段落开头（手机号、电话、邮箱、身份证号、银行卡号会被替换），它的判断要逐字引用原文，RedMast 核对过才采用。RedMast 自己不调用任何模型接口。
+文件在本机解析和生成；只把必要的片段交给你正在用的模型。规则拿不准某段是标题还是署名时，智能体看到的是打码后的段落开头（手机号、电话、邮箱、身份证号、银行卡号会被替换），它的判断要逐字引用原文，RedMast 核对过才采用。在页面里也可以自己改每段的识别结果，再重新排版。RedMast 自己不调用任何模型接口。
 
 ## 要注意
 
@@ -43,6 +43,7 @@ Official document format and gongwen check: turn a Markdown or Word draft into t
 ```sh
 redmast analyze 草稿.md                    # 每段认成了什么，哪些需要确认
 redmast format 草稿.md --issuer "示例市人民政府办公室文件" --doc-number "示政办发〔2026〕7号"
+redmast format 草稿.docx --issuer "示例市教育局、示例市财政局文件" --signature "示例市教育局、示例市财政局"   # 联合行文，主办机关在前
 redmast format 草稿.md --template 办公室 --seq 9      # 用单位模板，发文字号按今年第 9 号
 redmast check 已有公文.docx --strict      # 有不符合项时退出码为 1
 redmast fonts

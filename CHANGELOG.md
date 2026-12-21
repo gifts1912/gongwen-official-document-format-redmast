@@ -2,24 +2,35 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Joint issue: several organizations are set as an aligned masthead with “文件” beside them, several signers are laid out two per line, and signatures are arranged for sealed and unsealed documents. In the panel and on the command line, separate the names with “、”.
+- Long titles are broken between words, in a trapezoid or diamond shape. A recipient list too long for the first page moves to the imprint. Documents signed with a personal signature stamp get the space the standard asks for.
+- Drafts are understood far better: titles written on several lines, long recipient lists, joint signatures, attachment lists written in different ways and attached plans. On 54 real official texts not used while tuning, all paragraphs were recognised in 53 (2 before).
+- Word drafts: automatic numbering, inherited styles, theme fonts and text boxes are read the way Word reads them. Text files saved as GBK by Windows Notepad no longer turn into garbage.
+- The check covers about 40 items (about 30 before): copy number, classification, signers, title line breaks and spacing, heading numbers and their punctuation, attachment pages and names, notes and landscape pages.
+- Layout: the red rule sits about 4 mm below the document number instead of about 6 mm, and the date starts two characters after the signature whatever font shows it.
+- Fixed: two places in the generated .docx did not follow the Word file schema; the imprint could land on an odd page in long documents.
+- Panel: paragraph roles can be corrected before formatting again, copy number, classification, urgency, note and title have their own fields, results and errors scroll into view, and labels are readable in dark mode.
+- The English panel is English throughout; only text quoted from your document and font names stay Chinese.
+- More ways of writing phone numbers, ID numbers and card numbers are masked before anything is shown to the model.
+
 ## 0.1.9 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.8 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.7 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.6 (2026-12-19)
 

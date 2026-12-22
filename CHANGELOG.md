@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-22)
+
+- Free use no longer runs out: finding the elements, checking a .docx, and laying out your own draft with the full read-back report and a preview are free and unlimited. Writing the finished .docx needs Pro.
+- The built-in example is free throughout, and its finished file can be downloaded.
+- The upgrade window says what is free and what the step needs.
+- The payment window can switch between WeChat Pay and a bank card.
+
 ## 0.1.10 (2026-12-21)
 
 - On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.

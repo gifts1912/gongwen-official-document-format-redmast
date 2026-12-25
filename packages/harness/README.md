@@ -8,3 +8,5 @@ Lay out a draft (.md, .txt, .docx) as a GB/T 9704-2012 Chinese official document
 - Drafts are parsed and generated on your computer; only masked paragraph openings are shown to your model when it confirms paragraph roles. No fonts are shipped.
 
 Homepage: https://zhiyuanv.com/redmast.html
+
+To open it without a file, click “+” in the right sidebar and pick the **RedMast** card.

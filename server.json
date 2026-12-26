@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/redmast",
   "title": "Official Document Format & Gongwen · RedMast",
   "description": "Official document format and gongwen check: turn a Markdown or Word draft into GB/T 9704 layout.",
-  "version": "0.1.18",
+  "version": "0.1.20",
   "websiteUrl": "https://zhiyuanv.com/redmast.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "gongwen-official-document-format-redmast-mcp",
-      "version": "0.1.18",
+      "version": "0.1.20",
       "transport": {
         "type": "stdio"
       },

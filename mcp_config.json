@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "gongwen-official-document-format-redmast-mcp@0.1.18",
+        "gongwen-official-document-format-redmast-mcp@0.1.20",
         "mcp"
       ]
     }

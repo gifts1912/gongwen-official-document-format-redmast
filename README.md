@@ -2,6 +2,8 @@
 
 Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally. The checklist is for reference and needs a human review.
 
+![RedMast Live UI Demo](https://www.zhiyuanv.com/gifs/demo-redmast-en.gif)
+
 ## Features
 
 - Turn a draft into a GB/T 9704 .docx with masthead, joint issuers and imprint
@@ -14,6 +16,8 @@ Official document format and gongwen check: turn a Markdown or Word draft into t
 
 把草稿排成 GB/T 9704-2012《党政机关公文格式》的“文件格式”docx，或者检查一份已有的 docx，按条款逐项列出不合规的地方。
 可以在 DeepSeek Harness（右侧栏页面、`/redmast` 指令、技能）、Claude Code、Cursor、Codex 里用，也可以直接用命令行或本机页面。
+
+![公文排版·RedMast 真实界面演示](https://www.zhiyuanv.com/gifs/demo-redmast-zh.gif)
 
 ## 能做什么
 

@@ -9,7 +9,7 @@
       "name": "redmast",
       "source": "./packages/claude-plugin",
       "description": "Official document format and gongwen check: turn a Markdown or Word draft into the GB/T 9704 layout with masthead, document number, imprint and page numbers, or check an existing .docx clause by clause. Files are parsed locally.",
-      "version": "0.1.30",
+      "version": "0.1.31",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "version": "0.1.30"
+  "version": "0.1.31"
 }
